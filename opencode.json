@@ -52,5 +52,5 @@
       }
     }
   },
-  "plugin": ["oh-my-opencode", "opencode-antigravity-auth@beta"]
+  // "plugin": ["oh-my-opencode", "opencode-antigravity-auth@beta"]
 }
